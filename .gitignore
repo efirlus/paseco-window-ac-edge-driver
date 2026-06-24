@@ -1,0 +1,6 @@
+# SmartThings CLI build artifacts
+*.zip
+.tmp/
+# editor
+.DS_Store
+*.swp

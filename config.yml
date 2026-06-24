@@ -1,0 +1,6 @@
+name: Paseco Window AC
+packageKey: paseco-window-ac
+description: SmartThings Edge driver for Paseco WiFi window AC (PWA-3400W) via paseco-bridge LAN proxy.
+permissions:
+  lan: {}
+  discovery: {}
